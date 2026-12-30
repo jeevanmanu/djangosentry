@@ -25,7 +25,7 @@ SECRET_KEY = "django-insecure-pota(ql*(5qb8%%-6xe$@2yo3j!k^80r7(vi8(4e!(83q9@1ob
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['jeevanmanu.pythonanywhere.com']
 
 
 # Application definition
