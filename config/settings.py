@@ -115,7 +115,8 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = "static/"
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'  
 
 
 # Email
@@ -134,10 +135,5 @@ import sentry_sdk
 
 sentry_sdk.init(
     dsn="https://1bddd6b47d0c86591972951c15e1ee90@o4512689081548800.ingest.us.sentry.io/4512689113464832",
-    # To customize collected data (user info, request bodies, AI inputs/outputs),
-    # see https://docs.sentry.io/platforms/python/data-management/data-collected/
-    # data_collection={"user_info": False},
-    # Set traces_sample_rate to 1.0 to capture 100%
-    # of transactions for tracing.
     traces_sample_rate=1.0,
 )
