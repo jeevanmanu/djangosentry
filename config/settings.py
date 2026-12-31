@@ -134,6 +134,6 @@ LOGOUT_REDIRECT_URL = 'login'
 import sentry_sdk
 
 sentry_sdk.init(
-    dsn="https://1bddd6b47d0c86591972951c15e1ee90@o4512689081548800.ingest.us.sentry.io/4512689113464832",
+    dsn="https://1bddd6b47d0c86591972951c15e1ee90@o4512689081548800.ingest.sentry.io/4512689113464832",
     traces_sample_rate=1.0,
 )
